@@ -1,0 +1,32 @@
+[LOG] 2025-12-22 22:31:39 — Noticias guardadas en C:\Users\crist\proyectos\monitoring_pipeline\data\news_rss\news_rss_2025-12-22_22-31.csv con 241 registros
+[LOG] 2025-12-22 22:39:08 — Noticias guardadas en C:\Users\crist\proyectos\monitoring_pipeline\data\news_rss\news_rss_2025-12-22_22-38.csv con 241 registros
+[LOG] 2025-12-22 22:43:08 — Noticias guardadas en C:\Users\crist\proyectos\monitoring_pipeline\data\news_rss\news_rss_2025-12-22_22-42.csv con 241 registros
+[LOG] 2025-12-22 22:44:32 — Noticias guardadas en C:\Users\crist\proyectos\monitoring_pipeline\data\news_rss\news_rss_2025-12-22_22-44.csv con 241 registros
+[LOG] 2025-12-22 22:46:45 — Noticias guardadas en C:\Users\crist\proyectos\monitoring_pipeline\data\news_rss\news_rss_2025-12-22_22-46.csv con 241 registros
+[LOG] 2025-12-22 22:50:03 — Noticias guardadas en C:\Users\crist\proyectos\monitoring_pipeline\data\news_rss\news_rss_2025-12-22_22-49.csv con 240 registros
+[LOG] 2025-12-22 22:51:41 — Noticias guardadas con 240 registros
+[LOG] 2025-12-22 22:53:03 — Noticias guardadas con 240 registros
+[LOG] 2025-12-22 22:53:43 — Noticias guardadas con 240 registros
+[LOG] 2025-12-22 22:55:00 — Noticias guardadas con 240 registros
+[LOG] 2025-12-22 22:55:22 — Noticias guardadas con 240 registros
+[LOG] 2025-12-22 22:58:18 — Trends guardados en con 169 filas y 11 columnas
+[LOG] 2025-12-22 22:58:45 — Noticias guardadas con 240 registros
+[LOG] 2025-12-22 23:02:59 — Noticias guardadas con 240 registros
+[LOG] 2025-12-22 23:04:50 — Noticias guardadas con 240 registros
+[LOG] 2025-12-22 23:05:24 — Noticias guardadas con 240 registros
+[LOG] 2025-12-22 23:05:46 — Noticias guardadas con 240 registros
+[LOG] 2025-12-22 23:07:18 — Noticias guardadas con 240 registros
+[LOG] 2025-12-22 23:09:03 — Error al recolectar grupo ['Juan Daniel Oviedo', 'María Fernanda Cabal', 'Juan Manuel Galán', 'Paloma Valencia', 'Sergio Fajardo']: The request failed: Google returned a response with code 429
+[LOG] 2025-12-22 23:09:10 — Error al recolectar grupo ['Iván Cepeda', 'Daniel Quintero', 'David Luna', 'Mauricio Cárdenas', 'Vicky Dávila']: The request failed: Google returned a response with code 429
+[LOG] 2025-12-22 23:09:15 — Sin datos de trends en esta corrida
+[LOG] 2025-12-22 23:09:27 — Noticias guardadas con 240 registros
+[LOG] 2025-12-22 23:10:19 — Noticias guardadas con 240 registros
+[LOG] 2025-12-22 23:31:42 — Error al recolectar grupo ['Juan Daniel Oviedo', 'María Fernanda Cabal', 'Juan Manuel Galán', 'Paloma Valencia', 'Sergio Fajardo']: The request failed: Google returned a response with code 429
+[LOG] 2025-12-22 23:31:49 — Error al recolectar grupo ['Iván Cepeda', 'Daniel Quintero', 'David Luna', 'Mauricio Cárdenas', 'Vicky Dávila']: The request failed: Google returned a response with code 429
+[LOG] 2025-12-22 23:31:54 — Sin datos de trends en esta corrida
+[LOG] 2025-12-22 23:32:13 — Noticias guardadas con 240 registros
+[LOG] 2025-12-23 09:55:28 — Trends guardados con 169 filas y 12 columnas
+[LOG] 2025-12-23 09:55:44 — Noticias guardadas con 253 registros
+[LOG] 2025-12-23 11:05:03 — Sin datos de scraping en esta corrida
+[LOG] 2025-12-23 11:07:00 — Sin datos de scraping en esta corrida
+[LOG] 2025-12-23 11:07:43 — Sin datos de scraping en esta corrida
